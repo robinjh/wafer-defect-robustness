@@ -1,0 +1,97 @@
+{
+  "pilot": {
+    "correlated": {
+      "id": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "macro_f1": 1.0
+      },
+      "shift": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "macro_f1": 0.0
+      },
+      "random": {
+        "mean": 0.3154166666666667,
+        "sd": 0.029641960686387362,
+        "macro_f1": 0.3229403272203503
+      },
+      "agreement": 0.0
+    },
+    "randomized": {
+      "id": {
+        "mean": 0.8241666666666667,
+        "sd": 0.07758395989721932,
+        "macro_f1": 0.7895458106037478
+      },
+      "shift": {
+        "mean": 0.8270833333333334,
+        "sd": 0.0750867553789171,
+        "macro_f1": 0.7853692061775557
+      },
+      "random": {
+        "mean": 0.8420833333333333,
+        "sd": 0.07170178403173334,
+        "macro_f1": 0.8109114077975116
+      },
+      "agreement": 0.89125
+    }
+  },
+  "confirmation": {
+    "correlated": {
+      "id": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "macro_f1": 1.0
+      },
+      "shift": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "macro_f1": 0.0
+      },
+      "random": {
+        "mean": 0.3245,
+        "sd": 0.005347312409051873,
+        "macro_f1": 0.3303417607976873
+      },
+      "agreement": 0.0
+    },
+    "randomized": {
+      "id": {
+        "mean": 0.8285,
+        "sd": 0.049579481643115215,
+        "macro_f1": 0.8218084871309836
+      },
+      "shift": {
+        "mean": 0.8875000000000001,
+        "sd": 0.08176280480756516,
+        "macro_f1": 0.8674333117157881
+      },
+      "random": {
+        "mean": 0.874,
+        "sd": 0.009160035480280618,
+        "macro_f1": 0.8679200645311637
+      },
+      "agreement": 0.83575
+    },
+    "centered": {
+      "id": {
+        "mean": 0.9995,
+        "sd": 0.000684653196881443,
+        "macro_f1": 0.9994999968749805
+      },
+      "shift": {
+        "mean": 0.9995,
+        "sd": 0.000684653196881443,
+        "macro_f1": 0.9994999968749805
+      },
+      "random": {
+        "mean": 0.9995,
+        "sd": 0.000684653196881443,
+        "macro_f1": 0.9994999968749805
+      },
+      "agreement": 1.0
+    }
+  },
+  "validation": "21 run records; all confusion matrices independently recomputed; balanced randomization and centering invariance checked on a separate synthetic fixture"
+}
